@@ -42,7 +42,7 @@ _These were animated using a simple [wiggle expression](https://www.schoolofmoti
 Don't want to spend time using keyframes to animate? Cool.
 
 ### Pre-Animated Elements
-If you don’t have the time/knowledge to animate the components within the comps in the Project window, simply drag them into a new comp of your own and render them. You can also add additional effects to change the color or even further stylize what's already there.
+If you don’t have the time/knowledge to animate the components within the comps in the Project window, simply drag them into a new comp of your own and render them. You can also add additional effects to change the color or even further stylize what's already there. Double-click on any of the comps to customize them.
 
 ![image](https://user-images.githubusercontent.com/103549554/163097788-1a2fa229-d2a6-4c56-8143-fce0e9d83ee0.png)
 
@@ -51,4 +51,11 @@ _Project window showing just a few of the customizable and pre-animated comps av
 **Here's what another pre-animated component looks like.** Note: This gif cuts off before the loop.
 
 ![AnimatedFluxBars01](https://user-images.githubusercontent.com/103549554/163099050-02293623-b3c7-4755-a070-477e30fb65a5.gif)
+
+
+### Futuristic UI Presets
+![image](https://user-images.githubusercontent.com/103549554/163100485-37239174-240d-4cd8-a940-313f1d10f207.png)
+
+These user interfaces are ideal for saving time by laying out holograms in the foreground and/or background. They look great when layered and stacked, especially in 3D space!
+
 
