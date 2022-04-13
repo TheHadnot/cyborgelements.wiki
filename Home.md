@@ -33,4 +33,22 @@ BAR GLOW - Toggle the glow effect ON/OFF or adjust it
 
 BAR COLOR - Change the hue or saturation of the stroke
 
+When you use these preset effect controls and a little knowledge of keyframes together, you can make your first element, like this:
+
+![AnimatedSkinnyBars](https://user-images.githubusercontent.com/103549554/163096889-0d47437e-ffb9-4c44-8398-4b1b57ca0cfb.gif)
+
+_These were animated using a simple [wiggle expression](https://www.schoolofmotion.com/blog/wiggle-expression)._
+
+Don't want to spend time using keyframes to animate? Cool.
+
+### Pre-Animated Elements
+If you don’t have the time/knowledge to animate the components within the comps in the Project window, simply drag them into a new comp of your own and render them. You can also add additional effects to change the color or even further stylize what's already there.
+
+![image](https://user-images.githubusercontent.com/103549554/163097788-1a2fa229-d2a6-4c56-8143-fce0e9d83ee0.png)
+
+_Project window showing just a few of the customizable and pre-animated comps available in the file._
+
+**Here's what another pre-animated component looks like.** Note: This gif cuts off before the loop.
+
+![AnimatedFluxBars01](https://user-images.githubusercontent.com/103549554/163099050-02293623-b3c7-4755-a070-477e30fb65a5.gif)
 
