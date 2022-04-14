@@ -16,6 +16,10 @@ Let's get to the basics.
 ***
 
 ### FX Controllers
+![image](https://user-images.githubusercontent.com/103549554/163308943-e52f9c4a-325f-4be3-bf99-95627096f3d3.png)
+
+There's a folder within the project window of the AE file called 01 Controllable Elements FX. This folder has the essentials for anyone looking to create their own lines and shapes using starter elements such as the Solo Bar (pictured below).
+
 This is a **SOLO BAR**, which is an element that has been made using AE’s built-in **shape masking tools** and **trim paths**. I’ve added effects to them in the AE file to help you customize them more easily.
 
 _If you can't see your Effect Controls window, which should typically be a tab next to your Project window on the left in AE, you can access the Effect Controls by selecting Window > Effect Controls._
@@ -56,6 +60,6 @@ _Project window showing just a few of the customizable and pre-animated comps av
 ### Futuristic UI Presets
 ![image](https://user-images.githubusercontent.com/103549554/163100485-37239174-240d-4cd8-a940-313f1d10f207.png)
 
-These user interfaces are ideal for saving time by laying out holograms in the foreground and/or background. They look great when layered and stacked, especially in 3D space!
+These user interfaces are ideal for saving time by laying out holograms in the foreground and/or background. They're mostly static/non-animated to allow you to customize them as you please and save them as your own experimental comps. I'd highly recommend duplicating them first before doing any destructive editing. I figured that maybe someone would make use of these components as wireframes for mapping out fully-animated comps.
 
 
