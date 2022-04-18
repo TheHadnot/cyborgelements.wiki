@@ -63,3 +63,6 @@ _Project window showing just a few of the customizable and pre-animated comps av
 These user interfaces are ideal for saving time by laying out holograms in the foreground and/or background. They're mostly static/non-animated to allow you to customize them as you please and save them as your own experimental comps. I'd highly recommend duplicating them first before doing any destructive editing. I figured that maybe someone would make use of these components as wireframes for mapping out fully-animated comps.
 
 
+### Animated HUD Presets
+
+To speed up your workflow on any type of elements that will be in backgrounds, or even front and center, I've animated a set of comps in AE for you to be able to simply drag and drop into other comps. I do want to note that it's best to duplicate (Project Window > Select comp to duplicate > Cmd+D for Mac or Ctrl+D for PC) any of these comps you plan to use and drop them into the project window folder called Custom 001 - Your Experiments here. That way, you can change whatever you want and not worry about destructive editing. These compositions were animated at 4K so that they could be scaled down (if needed) as comps within other comps.
