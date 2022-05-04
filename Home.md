@@ -66,3 +66,22 @@ These user interfaces are ideal for saving time by laying out holograms in the f
 ### Animated HUD Presets
 
 To speed up your workflow on any type of elements that will be in backgrounds, or even front and center, I've animated a set of comps in AE for you to be able to simply drag and drop into other comps. I do want to note that it's best to duplicate (Project Window > Select comp to duplicate > Cmd+D for Mac or Ctrl+D for PC) any of these comps you plan to use and drop them into the project window folder called Custom 001 - Your Experiments here. That way, you can change whatever you want and not worry about destructive editing. These compositions were animated at 4K so that they could be scaled down (if needed) as comps within other comps.
+
+![image](https://user-images.githubusercontent.com/103549554/166612932-fc8f2bef-4b9e-439b-a411-d27ca92d361e.png)
+
+As pictured below, there are six static and pre-animated templates to get you started if you don't have time to put one together from scratch. While building Cyborg Elements, I've realized that these come in handy during scenes where they're background objects (with a nice camera blur effect applied for added realism). Use them however you want. Your imagination is the only limit.
+
+![image](https://user-images.githubusercontent.com/103549554/166613351-8254a0a1-1d26-422a-bf51-d430a77edc19.png)
+
+### Transition Effects
+
+These days, transition effects are getting much more sophisticated and stylistic. While I'm no glitch-warp-twist-zoom-transition-making wizard, I figured that it wouldn't hurt to throw in a few potentially useful effects that I've composed and utilized within my own projects.
+
+![image](https://user-images.githubusercontent.com/103549554/166613712-a38ced98-38fa-4c6d-9214-8ba868b89b1f.png)
+
+Here are a few examples combining two or more of the transition effects together:
+
+![GlitchTransitionSample](https://user-images.githubusercontent.com/103549554/166614111-3b5bbdf5-7d08-448c-b423-7a5cc252a848.gif)
+![GlitchTransitionSample2](https://user-images.githubusercontent.com/103549554/166614390-d24e107a-98aa-43cc-a770-cf067c3a8693.gif)
+
+Stacking these transition overlays is highly recommended for that punkish, grunge effect we commonly see in films and other cyberpunk-related advertisements. In my humble opinion, the messier they look, the better.
