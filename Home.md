@@ -85,3 +85,7 @@ Here are a few examples combining two or more of the transition effects together
 ![GlitchTransitionSample2](https://user-images.githubusercontent.com/103549554/166614390-d24e107a-98aa-43cc-a770-cf067c3a8693.gif)
 
 Stacking these transition overlays is highly recommended for that punkish, grunge effect we commonly see in films and other cyberpunk-related advertisements. In my humble opinion, the messier they look, the better.
+
+That sums up Cyborg Elements 1.0. I'll do my best to keep this document updated with any new features, changes, or annotations.
+
+Thank you for reading, and thank you for using Cyborg Elements!
