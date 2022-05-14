@@ -90,6 +90,7 @@ Stacking these transition overlays is highly recommended for that punkish, grung
 ### Tutorials
 
 Don't feel like reading? That's alright! I've taken the time to record some easy-to-follow walkthroughs for using the assets in Adobe After Effects as well as Adobe Premiere:
+
 [Using Cyborg Elements 1.0 - Intro](https://www.youtube.com/watch?v=pf80721CU6s)
 
 [Cyborg Elements 1.0 - How to Drag N' Drop for Editors](https://www.youtube.com/watch?v=zqg_zFAeGGg)
