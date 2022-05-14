@@ -12,6 +12,7 @@ Let's get to the basics.
 3. Futuristic UI Presets
 4. Animated HUD Presets
 5. Transition FX
+6. Tutorials
 
 ***
 
@@ -85,6 +86,15 @@ Here are a few examples combining two or more of the transition effects together
 ![GlitchTransitionSample2](https://user-images.githubusercontent.com/103549554/166614390-d24e107a-98aa-43cc-a770-cf067c3a8693.gif)
 
 Stacking these transition overlays is highly recommended for that punkish, grunge effect we commonly see in films and other cyberpunk-related advertisements. In my humble opinion, the messier they look, the better.
+
+### Tutorials
+
+Don't feel like reading? That's alright! I've taken the time to record some easy-to-follow walkthroughs for using the assets in Adobe After Effects as well as Adobe Premiere:
+[Using Cyborg Elements 1.0 - Intro](https://www.youtube.com/watch?v=pf80721CU6s)
+
+[Cyborg Elements 1.0 - How to Drag N' Drop for Editors](https://www.youtube.com/watch?v=zqg_zFAeGGg)
+
+[Cyborg Elements 1.0 - After Effects Walkthrough](https://www.youtube.com/watch?v=02POY2njHpc)
 
 That sums up Cyborg Elements 1.0. I'll do my best to keep this document updated with any new features, changes, or annotations.
 
